@@ -1,0 +1,61 @@
+reponse,niveau
+"Aucune politique n'existe, rien n'est en place.",0
+Il n'y a aucune sauvegarde des données.,0
+Aucune formation de sensibilisation n'a jamais été organisée.,0
+"Pas de gestion des comptes, tout le monde partage le même mot de passe.",0
+Aucune procédure de gestion des incidents n'existe.,0
+Nous n'avons rien mis en place pour ce contrôle.,0
+"Aucune mesure, le sujet n'a jamais été abordé.",0
+Il n'existe aucun inventaire ni aucun contrôle.,0
+Les droits d'accès ne sont jamais définis ni vérifiés.,0
+"Aucun document, aucune action, aucune preuve.",0
+"Quelques actions ponctuelles, faites au cas par cas, sans aucune documentation.",1
+"Un mail de rappel sur le phishing a été envoyé une fois, de façon informelle.",1
+Les sauvegardes sont faites parfois à la main quand quelqu'un y pense.,1
+Les incidents sont traités de manière improvisée selon la personne présente.,1
+"Un administrateur retire certains accès de temps en temps, sans règle.",1
+Des actions isolées existent mais rien n'est planifié ni écrit.,1
+Une sensibilisation ponctuelle a eu lieu une seule fois l'an dernier.,1
+La pratique dépend entièrement d'une personne et reste occasionnelle.,1
+"Quelques mots de passe sont changés ponctuellement, sans politique.",1
+"Des efforts au cas par cas, non répétés et non documentés.",1
+"Les sauvegardes sont faites chaque semaine selon un planning, mais aucun test de restauration n'est réalisé.",2
+La pratique est répétée régulièrement mais elle n'est pas formalisée par écrit.,2
+"Les comptes sont revus régulièrement par habitude, sans procédure écrite.",2
+"Les incidents sont traités de la même façon à chaque fois, mais sans procédure documentée.",2
+"Une formation est faite chaque année pour les nouveaux, sans programme formalisé.",2
+Le processus est répété mais informel et non vérifié.,2
+"Les sauvegardes tournent automatiquement chaque nuit, mais la restauration n'est jamais testée.",2
+"Les mises à jour sont appliquées régulièrement, sans politique écrite.",2
+Les droits sont vérifiés régulièrement mais la méthode n'est pas documentée.,2
+"Pratique régulière et répétable, mais sans documentation ni preuve formelle.",2
+Une procédure écrite et validée existe et elle est appliquée par toutes les équipes.,3
+"La politique de contrôle d'accès est documentée, approuvée et appliquée partout.",3
+"Le plan de sauvegarde est formalisé, documenté et les tests de restauration sont décrits.",3
+Un programme de sensibilisation documenté est appliqué à tout le personnel.,3
+La procédure de gestion des incidents est formalisée et connue de tous.,3
+"Le processus est défini, documenté et standardisé dans l'organisme.",3
+Une politique écrite encadre les mots de passe et elle est appliquée.,3
+Les rôles et responsabilités sont documentés et validés par la direction.,3
+La revue des droits suit une procédure documentée et formalisée.,3
+"Processus formalisé, document approuvé et appliqué de façon homogène.",3
+La revue des accès est documentée et suivie par des indicateurs mesurés chaque mois.,4
+"Les tests de restauration sont mesurés, avec un tableau de bord et des objectifs chiffrés.",4
+Le taux de participation aux formations est mesuré et suivi par indicateurs.,4
+Les incidents sont suivis avec des indicateurs de délai de traitement et revus en comité.,4
+Le processus est mesuré et piloté à l'aide de KPI réguliers.,4
+Des indicateurs de performance mesurent l'efficacité du contrôle chaque trimestre.,4
+Les écarts sont mesurés et suivis dans un tableau de bord sécurité.,4
+"Le contrôle est documenté, appliqué et ses résultats sont mesurés par des métriques.",4
+Le suivi quantitatif permet de piloter le processus avec des indicateurs.,4
+"Les accès sont contrôlés, documentés et mesurés par des indicateurs de conformité.",4
+Le processus est mesuré et amélioré en continu grâce aux retours d'expérience.,5
+Les indicateurs déclenchent des actions d'amélioration continue automatisées.,5
+"La politique d'accès est documentée, mesurée, auditée et améliorée en continu.",5
+Les résultats des tests servent à optimiser le processus de façon continue.,5
+Amélioration continue : chaque incident alimente une revue et une optimisation.,5
+Le programme est optimisé chaque année à partir des mesures et des retours.,5
+"Le contrôle est automatisé, mesuré et continuellement amélioré.",5
+Une démarche d'amélioration continue est en place avec des revues régulières.,5
+Le processus est optimisé en permanence à partir des indicateurs et des audits.,5
+Les bonnes pratiques sont améliorées en continu et partagées dans tout l'organisme.,5
